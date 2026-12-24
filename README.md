@@ -5,7 +5,7 @@ Cloud engineer and founder of [Eudora Technology](https://eudora.lk), Sri Lanka.
 ## Featured: Smart School
 **[eschool.edu.lk](https://eschool.edu.lk)** | **[source](https://github.com/ishankax/smart-school)**
 
-A free and open-source school learning system for Grades 1 to 5 in Sinhala, Tamil and English: lessons, textbook reader, games, exams, labs and tools for teachers and parents. The plan is that government-funded schools use it free.
+A free and open-source school learning system for Grades 1 to 5 in Sinhala, Tamil and English: lessons, textbook reader, games, exams, labs and tools for teachers and parents. It is free for all schools.
 
 ## Learning
 - **[Eudora Exam Prep](https://exams.eudora.lk)**: study and practice for cloud certification exams. [Source](https://github.com/ishankax/exam-prep).
